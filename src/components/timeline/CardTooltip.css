@@ -1,0 +1,51 @@
+/* Стилизованный тултип карточки (замена нативного title). */
+.card-tooltip {
+  position: fixed;
+  z-index: 300;
+  transform: translateX(-50%);
+  max-width: 280px;
+  min-width: 130px;
+  padding: 8px 10px;
+  background: var(--mantle);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+  font-size: 12px;
+  line-height: 1.45;
+  text-align: left;
+  white-space: normal;
+  pointer-events: none;
+  animation: tooltip-in 0.1s ease;
+}
+
+/* Ключframes сохраняют translateX(-50%) — общий popover-in его перетирает. */
+@keyframes tooltip-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -6px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.card-tooltip__title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.card-tooltip__text {
+  margin-top: 2px;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.card-tooltip__meta,
+.card-tooltip__tags {
+  margin-top: 2px;
+  color: var(--subtext);
+  word-break: break-word;
+}

@@ -1,0 +1,89 @@
+/* Выпадающий выбор в стиле полей ввода (цвета темы). */
+.select {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.select__control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--mantle);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.select__control:hover {
+  border-color: var(--subtext);
+}
+
+.select__control:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.select__value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.select__caret {
+  color: var(--subtext);
+  font-size: 10px;
+  flex-shrink: 0;
+}
+
+.select__menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  max-height: 220px;
+  overflow-y: auto;
+  background: var(--mantle);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+.select__menu--up {
+  top: auto;
+  bottom: calc(100% + 4px);
+}
+
+.select__option {
+  display: block;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+  text-align: left;
+  padding: 7px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.select__option:hover {
+  background: var(--base);
+}
+
+.select__option.is-selected {
+  color: var(--accent);
+  font-weight: 600;
+}

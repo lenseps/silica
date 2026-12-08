@@ -1,0 +1,130 @@
+/* Silica — глобальные стили (Catppuccin Latte) */
+
+:root {
+  --base: #eff1f5;
+  --mantle: #e6e9ef;
+  --border: #ccd0da;
+  --text: #4c4f69;
+  --subtext: #6c6f85;
+  --accent: #1e66f5;
+  --on-accent: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-size: 16px;
+  background: var(--base);
+  color: var(--text);
+  overflow: hidden;
+}
+
+/* Нативных select в приложении нет; правило оставлено как страховка
+   для любых будущих <select> — их popup всё равно рисует вебвью. */
+select option {
+  background: var(--mantle);
+  color: var(--text);
+}
+
+select optgroup {
+  background: var(--base);
+  color: var(--subtext);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: relative;
+}
+
+/* ---------- Общие кнопки ---------- */
+
+.icon-btn {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--base);
+  font-family: inherit;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.icon-btn:hover,
+.icon-btn.is-open {
+  background: var(--border);
+}
+
+.icon-btn--small {
+  width: 32px;
+  height: 32px;
+  font-size: 13px;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--mantle);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--border);
+}
+
+.btn--primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn--primary:hover {
+  background: var(--accent);
+  filter: brightness(1.05);
+}
+
+.btn--danger {
+  color: #d20f39;
+}
+
+.btn--danger.is-armed {
+  background: #d20f39;
+  border-color: #d20f39;
+  color: #fff;
+}
+
+@keyframes popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

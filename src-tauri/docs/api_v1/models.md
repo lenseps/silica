@@ -10,6 +10,7 @@
 ```rust
 pub struct Style {
     pub id: Uuid,
+    pub title: String, // Style name shown in pickers.
     pub color: String,
     pub background_color: String,
 }

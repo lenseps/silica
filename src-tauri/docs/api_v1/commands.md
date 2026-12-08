@@ -66,6 +66,7 @@ const add_result = await invoke("styles", {
     op: "add",
     data: {
       id: default_uuid,
+      title: "Акцентный",
       color: "#000000",
       background_color: "#ffffff",
     },
@@ -96,6 +97,7 @@ invoke("styles", {
     id: default_uuid,
     data: {
       id: default_uuid,
+      title: "Акцентный",
       color: "#ffdd00",
       background_color: "#223344",
     },

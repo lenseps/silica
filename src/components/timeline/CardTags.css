@@ -1,0 +1,31 @@
+/* Ряд тегов в карточке: компактные пилюли, излишек — «+N». */
+.card-tags {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 3px;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.card-tags__chip {
+  font-size: 10px;
+  line-height: 1.2;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.06);
+  color: inherit;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+  max-width: 55%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+/* «+N» не сжимается — счётчик всегда читаем. */
+.card-tags__chip--more {
+  flex-shrink: 0;
+  opacity: 0.75;
+}
