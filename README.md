@@ -77,15 +77,15 @@ Silica is being developed as a desktop application using:
 
 ## Project status
 
-🚧 **Work in progress**
+🌙 **Dormant — open for contributions**
 
-Silica is currently under active development. The project is evolving as the core timeline concept and application architecture are being developed and tested.
+Silica is currently in a dormant state. The core timeline concept and application architecture are in place, but active development has paused.
+
+The repository will remain public and the code is available under the MIT license.
 
 ## Contributing
 
-Contributions, ideas and feedback are welcome.
-
-If you find a bug or have an idea for improving Silica, feel free to open an issue or submit a pull request.
+Silica is open to contributions from the community. If you'd like to pick up development, extend features, or fix issues — PRs and issues are welcome.
 
 ## License
 
